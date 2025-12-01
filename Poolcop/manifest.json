@@ -1,0 +1,10 @@
+{
+  "domain": "poolcop",
+  "name": "poolcop",
+  "version": "1.0.0",
+  "documentation": "https://www.poolcopilot.com/api/docs/",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["@your-github-username"],
+  "iot_class": "cloud_polling"
+}
